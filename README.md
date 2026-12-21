@@ -1,2 +1,7 @@
-# ImpulsoCeroApp
-Es una aplicación web progresiva (PWA) para controlar los gastos hormiga justo antes de que ocurran, sin conectarse a tus bancos ni pedir datos sensibles. En lugar de mostrarte a fin de mes en qué se fue tu dinero, te ayuda a frenar compras pequeñas por impulso, convertir cada monto en horas de trabajo y sumar lo que salvas hacia una meta concreta.
+# ImpulsoCeroApp (TypeScript + Propuesta C + PWA + Deploy)
+
+![ImpulsoCeroApp logo](assets/brand/logo-claro.png)
+
+Núcleo financiero en TypeScript (`ImpulsoCeroCore`) para frenar **gastos hormiga**, con los recortes PNG de la **Propuesta C** en modo día (`logo-claro.png`), modo oscuro (`logo-oscuro.png`) e ícono de app (`icon-512.png`).
+
+Consulta `DEPLOY.md` para la guía completa de publicación en Cloudflare Pages y GitHub Pages.

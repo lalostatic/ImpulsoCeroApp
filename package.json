@@ -1,0 +1,16 @@
+{
+  "name": "impulso-cero-ts",
+  "version": "1.5.0",
+  "description": "Núcleo TypeScript, logos modo día y oscuro (Propuesta C), PWA y despliegue gratuito.",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node public/dist/demo.js",
+    "serve:pwa": "npm run build && npx serve public",
+    "deploy:cf": "npm run build && npx wrangler pages deploy public"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
