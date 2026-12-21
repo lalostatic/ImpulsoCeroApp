@@ -1,0 +1,32 @@
+{
+  "brandName": "ImpulsoCeroApp",
+  "wordmark": "ImpulsoCero APP",
+  "concept": "Propuesta C — Hormiga geométrica frenada por la barra vertical 'I' en coral",
+  "palette": {
+    "bgDark": "#141619",
+    "bgLightAlabaster": "#F6F5F1",
+    "cardBg": "#1E2227",
+    "cardBgLight": "#FFFFFF",
+    "cardInner": "#262B32",
+    "cardInnerLight": "#ECEAE3",
+    "borderSubtle": "#343B44",
+    "borderSubtleLight": "#DDD9CE",
+    "stopCoral": "#E85D4A",
+    "accentMint": "#10B981",
+    "warnAmber": "#F59E0B",
+    "textAlabaster": "#F6F5F1",
+    "textDarkInk": "#141619"
+  },
+  "typography": {
+    "family": "Neo-grotesque sans-serif (Inter / Geist / system-ui)",
+    "numericVariant": "tabular-nums"
+  },
+  "assets": {
+    "wordmarkLightFull": "assets/brand/logo-propuesta-c-claro.png",
+    "wordmarkLight": "assets/brand/logo-claro.png",
+    "wordmarkDark": "assets/brand/logo-oscuro.png",
+    "appIcon512": "assets/brand/icon-512.png",
+    "darkModeAndAppIconSheet": "assets/brand/identidad-oscuro-e-icono.png",
+    "homeScreenMockup": "assets/brand/mockup-pantalla-inicio.png"
+  }
+}
